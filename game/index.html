@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Komet Bazaar — Spot the Difference</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <header id="hud">
+    <div id="brand">
+      <div id="logo-badge" aria-hidden="true">✦</div>
+      <div>
+        <h1>KOMET BAZAAR</h1>
+        <p id="level-name">Level 1 · Comet Night Market</p>
+      </div>
+    </div>
+    <div id="found-box" class="hud-box">
+      <span id="found-count">0 / 7 found</span>
+      <span id="left-count">7 LEFT</span>
+      <div id="found-dots" aria-hidden="true"></div>
+    </div>
+    <div id="timer-box" class="hud-box">
+      <span id="timer-label">TIME</span>
+      <span id="timer-value">2:30</span>
+      <div id="timer-track"><div id="timer-bar"></div></div>
+    </div>
+    <div id="score-box" class="hud-box">
+      <span id="score-label">SCORE</span>
+      <span id="score-value">0</span>
+      <span id="streak-value">streak ×0</span>
+    </div>
+    <nav id="controls">
+      <button id="hint-button" type="button">💡 Hint <kbd>H</kbd><span id="hint-count">3</span></button>
+      <button id="pause-button" type="button">❚❚ Pause</button>
+      <button id="restart-button" type="button">↻ Restart</button>
+    </nav>
+  </header>
+  <section id="board-wrap">
+    <canvas id="board" width="1200" height="540" aria-label="Two near-identical pictures. Click a difference in either picture."></canvas>
+    <div id="overlay" hidden>
+      <div id="overlay-card">
+        <p id="overlay-kicker">LEVEL COMPLETE</p>
+        <h2 id="overlay-title">Every difference found!</h2>
+        <p id="overlay-text"></p>
+        <button id="overlay-button" type="button">Next scene →</button>
+      </div>
+    </div>
+    <div id="toast" role="status"></div>
+  </section>
+  <footer id="help-bar">
+    <span>👆 Click a difference in <b>either</b> picture</span>
+    <span class="penalty-note">✕ wrong click = −5 seconds</span>
+    <span><kbd>H</kbd> hint · <kbd>R</kbd> restart · <kbd>Esc</kbd> pause</span>
+    <span id="best-score"></span>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
